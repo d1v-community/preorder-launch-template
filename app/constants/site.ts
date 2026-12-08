@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Add preorder, shipment, and customer update models",
       "Trigger launch emails after checkout or release milestones",
       "Replace placeholder sections with your hero offer and timeline"
+    ]
+  },
+  "login": {
+    "eyebrow": "Launch access",
+    "title": "Give preorder buyers a clean way to track their reservation and next steps.",
+    "description": "Sign in to review preorder status, launch updates, and fulfillment timing from one focused surface.",
+    "audience": "Early buyers, launch customers, and limited-drop members",
+    "emailLabel": "Preorder email",
+    "emailPlaceholder": "buyer@launch.com",
+    "emailHint": "Use the email tied to your reservation, deposit, or launch access.",
+    "trustPoints": [
+      "Reservation status and launch updates stay visible after the first payment.",
+      "Scarcity messaging can transition into fulfillment clarity instead of support debt.",
+      "The same account can later expand from preorder tracking into full order access."
     ]
   },
   "heroMetrics": [
